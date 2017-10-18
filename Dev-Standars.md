@@ -4,7 +4,7 @@
 
 #### Classes and functions follow a camelCase naming, like this:
 
-> class modelActions
+> class ModelActions
 
 > modelFuction
 
@@ -12,9 +12,9 @@
 
 > let longProp;
 
-> obj = new modelActions
+> obj = new ModelActions
 
-> objModel = new modelActions
+> objModel = new ModelActions
 
 #### Files and folder follow this notation:
 
@@ -42,24 +42,24 @@
 
 The creation of a new model must be defined in the database as a new collection, using the base name in plural, if the new model is for animals then the collection name must be `Animals`. This is an expected naming and must be respected.
 
-A model contains the schema `modelSchema` and a class interface `modelActions` to control the data flow, such as basic CRUD actions over the model and other useful actions related to the model
+A model contains the schema `modelSchema` and a class interface `ModelActions` to control the data flow, such as basic CRUD actions over the model and other useful actions related to the model
 
 > model.js
 
 > modelSchema = {}
 
-> class modelActions{}
+> class ModelActions{}
 
-> module.exports = {modelActions,modelSchema};
+> module.exports = {ModelActions,modelSchema};
 
 ### Model Actions
 
-The model actions class implementation `modelActions` contains specific interfaces as functions that in most cases return as a callback a bool state `ok` and a message in form of a document.
+The model actions class implementation `ModelActions` contains specific interfaces as functions that in most cases return as a callback a bool state `ok` and a message in form of a document.
 
 The bool state `ok` is `true` if the action was successfully completed, and `false` if it failed.
 The document object returned can be a DB object or a message that can contain an informative message of types: `message` or `error`
 
-> class modelActions
+> class ModelActions
 
 > {
 
@@ -80,7 +80,7 @@ The document object returned can be a DB object or a message that can contain an
 
 The controllers are the end point of the routes. 
 
-Each model `model.js` must have it's own controller `model_ctrl.js` which handles the available routes defined in the router and makes use of the model actions interface `modelActions`. 
+Each model `model.js` must have it's own controller `model_ctrl.js` which handles the available routes defined in the router and makes use of the model actions interface `ModelActions`. 
 
 If the controller `model_ctrl.js` handles internal CRUD methods, then it must go under `controllers/crud` or if it provides interfaces for the API it must go under `controllers/api`
 
