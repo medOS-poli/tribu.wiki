@@ -1,6 +1,3 @@
-401: Unauthorized request
-
-
 The following codes are standards:
 
 > `400`: bad request, incomplete request body
