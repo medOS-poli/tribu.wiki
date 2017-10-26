@@ -84,17 +84,7 @@ Each model `model.js` must have it's own controller `model_ctrl.js` which handle
 
 If the controller `model_ctrl.js` handles internal CRUD methods, then it must go under `controllers/crud` or if it provides interfaces for the API it must go under `controllers/api`
 
-The controllers receives as parameters a request `req` and a response `res` and in some cases a 'next' callback, a response must contain a status code before sending the response out.
-
-The following codes are standards:
-
-> `400`: bad request, incomplete request body
-
-> `404`: not found
-
-> `500`: internal error
-
-> `200`: okay
+The controllers receives as parameters a request `req` and a response `res` and in some cases a 'next' callback, a response must contain a status code before sending the response out (refer to the Http Code page).
 
 Right after a status response a JSON document is expected to be sent, with the expected message 'message' 'error' or DB object 
 
