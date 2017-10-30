@@ -11,3 +11,7 @@ The following codes are standards:
 > `500`: internal error
 
 > `200`: okay
+
+The following codes are specific-case standards:
+
+> `418`: user not in community
